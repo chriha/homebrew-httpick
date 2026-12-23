@@ -6,30 +6,30 @@ class Httpick < Formula
   desc "Terminal interface for the .http files in your repository"
   homepage "https://github.com/chriha/httpick"
   # Homebrew would read 64 from the file name.
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   uses_from_macos "curl"
 
   on_macos do
     on_arm do
-      url "https://github.com/chriha/httpick/releases/download/v0.1.1/httpick_0.1.1_darwin_arm64.tar.gz"
-      sha256 "964de0b6060c201ecd5c50c609831f9b86eec1f7f3d926c433c730bc50b78f3b"
+      url "https://github.com/chriha/httpick/releases/download/v0.2.0/httpick_0.2.0_darwin_arm64.tar.gz"
+      sha256 "717bd3d0bd91eac09bbfffbf378e5f962436241e5c185a339d91b33b764571a4"
     end
     on_intel do
-      url "https://github.com/chriha/httpick/releases/download/v0.1.1/httpick_0.1.1_darwin_amd64.tar.gz"
-      sha256 "826399bc510995f7edb057f0c2b48c810c59a7f21c64a7b51c9550a0941b4c01"
+      url "https://github.com/chriha/httpick/releases/download/v0.2.0/httpick_0.2.0_darwin_amd64.tar.gz"
+      sha256 "a0a784ef6666f45f4761baa53da53a926e81634d5825e87cc999b35213e408ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chriha/httpick/releases/download/v0.1.1/httpick_0.1.1_linux_arm64.tar.gz"
-      sha256 "43e4ef53f73a2e979124a910170c58ba7fe2a17314475b89ff2066ba4090db89"
+      url "https://github.com/chriha/httpick/releases/download/v0.2.0/httpick_0.2.0_linux_arm64.tar.gz"
+      sha256 "ee7c961ba2cdf125ddda9317027d848068c446be57967654785b3639ce803453"
     end
     on_intel do
-      url "https://github.com/chriha/httpick/releases/download/v0.1.1/httpick_0.1.1_linux_amd64.tar.gz"
-      sha256 "927d3f19b6bca3455e67e0f8173ffb2eb4c85f832a57291f08f516a39eabca6a"
+      url "https://github.com/chriha/httpick/releases/download/v0.2.0/httpick_0.2.0_linux_amd64.tar.gz"
+      sha256 "f4db6fac1fded9f250c245d7e95ce2008f08615532ee2a1c84986aae45a81e84"
     end
   end
 
